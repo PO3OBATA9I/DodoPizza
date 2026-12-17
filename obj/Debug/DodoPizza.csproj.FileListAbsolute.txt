@@ -1,0 +1,11 @@
+C:\Users\stud.R213-02\Documents\11ОП Урбанская\DodoPizza\bin\Debug\DodoPizza.exe.config
+C:\Users\stud.R213-02\Documents\11ОП Урбанская\DodoPizza\bin\Debug\DodoPizza.exe
+C:\Users\stud.R213-02\Documents\11ОП Урбанская\DodoPizza\bin\Debug\DodoPizza.pdb
+C:\Users\stud.R213-02\Documents\11ОП Урбанская\DodoPizza\obj\Debug\DodoPizza.csproj.AssemblyReference.cache
+C:\Users\stud.R213-02\Documents\11ОП Урбанская\DodoPizza\obj\Debug\DodoPizza.csproj.SuggestedBindingRedirects.cache
+C:\Users\stud.R213-02\Documents\11ОП Урбанская\DodoPizza\obj\Debug\DodoPizza.Form1.resources
+C:\Users\stud.R213-02\Documents\11ОП Урбанская\DodoPizza\obj\Debug\DodoPizza.Properties.Resources.resources
+C:\Users\stud.R213-02\Documents\11ОП Урбанская\DodoPizza\obj\Debug\DodoPizza.csproj.GenerateResource.cache
+C:\Users\stud.R213-02\Documents\11ОП Урбанская\DodoPizza\obj\Debug\DodoPizza.csproj.CoreCompileInputs.cache
+C:\Users\stud.R213-02\Documents\11ОП Урбанская\DodoPizza\obj\Debug\DodoPizza.exe
+C:\Users\stud.R213-02\Documents\11ОП Урбанская\DodoPizza\obj\Debug\DodoPizza.pdb
